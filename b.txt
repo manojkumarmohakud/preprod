@@ -1,0 +1,7 @@
+Hi this is my first code
+Hi i have added 2nd line
+<<<<<<< HEAD
+Hi i have tested one code that is working fine ready to deploy in the production
+=======
+hi i  have one more CODE
+>>>>>>> a02927fb98d0df619906963a25d668b4a820e63e
